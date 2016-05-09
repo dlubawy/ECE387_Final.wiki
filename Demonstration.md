@@ -1,1 +1,1 @@
-<iframe width="560" height="315" src="https://www.youtube.com/embed/DeEX2fT-voE" frameborder="0" allowfullscreen></iframe>
+[Video demonstration of RFM22 sending code to radio outlet.](https://youtu.be/DeEX2fT-voE)
